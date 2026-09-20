@@ -1,10 +1,15 @@
 # [Multiple Access Technologies]
 
 1. TDMA (Time Division Multiple Access)
-  
-2. OFDMA (Orthogonal Frequency Division Multiple Access)
+  - Highly dynamic: can reallocate the resource quickly.
 
-3. DAMA (Demand Assigned Multiple Access)
+2. CDMA (Code Division Multiple Access)
+
+3. SDMA (Space Division Multiple Access)
+  
+4. OFDMA (Orthogonal Frequency Division Multiple Access)
+
+5. DAMA (Demand Assigned Multiple Access)
 
 
 # [Link Optimization and Adaptation]
@@ -18,3 +23,8 @@
 1. ARQ(Automatic Repeat Request): If a receiver detects an error in a packet, it discards it and requests a complete retransmission from the sender. 
 2. HAQR(Hybrid ARQ): ARQ + FEC(Forward Error Correction). If a packet is corrupted, the receiver saves the bad data in a buffer. When the retransmission arrives, it combines the old and new signals to successfully decode the packet. 
 
+# [Network and Resource Management]
+  These high level functions oversee the entire network to guarantee Quality of Service and prevent congestion. 
+1. Admission Control
+
+2. Radio-Resource Management: 
