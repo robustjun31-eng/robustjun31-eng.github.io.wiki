@@ -1,7 +1,12 @@
 # [Multiple Access Technologies]
 
 1. TDMA (Time Division Multiple Access)
+  - Provided a channel to one user for a short period of time. 
   - Highly dynamic: can reallocate the resource quickly.
+
+  - Synchronization between stations
+  - A reference signal needs to be periodically sent. 
+  - Overhead for to access control
 
 2. CDMA (Code Division Multiple Access)
 
